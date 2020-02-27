@@ -8,3 +8,4 @@
 ### Check Website Performance
 
 1. https://gf.dev/website-audit
+2. https://developers.google.com/speed/pagespeed/insights/
