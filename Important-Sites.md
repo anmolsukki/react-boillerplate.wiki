@@ -4,3 +4,7 @@
 2. https://www.color-hex.com/
 3. https://htmlcolorcodes.com/
 4. https://www.w3schools.com/colors/default.asp
+
+### Check Website Performance
+
+1. https://gf.dev/website-audit
