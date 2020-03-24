@@ -9,3 +9,6 @@
 
 1. https://gf.dev/website-audit
 2. https://developers.google.com/speed/pagespeed/insights/
+
+### mobile Friendly Test
+1. https://search.google.com/test/mobile-friendly
