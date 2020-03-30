@@ -12,3 +12,8 @@
 
 ### mobile Friendly Test
 1. https://search.google.com/test/mobile-friendly
+
+### Icons and Design
+1. https://undraw.co/
+2. https://icons8.com/
+3. https://favicon.io/
