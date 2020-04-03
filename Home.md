@@ -20,6 +20,20 @@ and search <b>css-loader</b> and replace with
     },
 },
 ```
+if not working
+
+```
+{
+    loader: require.resolve('css-loader'),
+    options: {
+     importLoaders: 1,
+     modules: {
+      localIdentName: "[name]__[local]___[hash:base64:5]"
+     }
+   },
+},
+```
+
 then
 
 ```
