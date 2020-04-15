@@ -1,12 +1,10 @@
 ### Color Picker
-
 1. https://flatuicolors.com/
 2. https://www.color-hex.com/
 3. https://htmlcolorcodes.com/
 4. https://www.w3schools.com/colors/default.asp
 
 ### Check Website Performance
-
 1. https://gf.dev/website-audit
 2. https://developers.google.com/speed/pagespeed/insights/
 
@@ -29,3 +27,6 @@
 ### Resume Making
 1. https://novoresume.com/
 2. http://changeleaders.cvowl.com/?utm_source=changeleaders&utm_medium=email
+
+### Article and blogs
+1. https://stackshare.io/feed
