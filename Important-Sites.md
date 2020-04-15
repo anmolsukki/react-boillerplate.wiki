@@ -20,3 +20,7 @@
 
 ### UI Design
 1. https://materializecss.com/
+2. https://www.creative-tim.com/
+
+### Learning Site
+1. https://zerotomastery.io/
