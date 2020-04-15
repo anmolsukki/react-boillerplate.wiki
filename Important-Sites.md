@@ -30,3 +30,7 @@
 
 ### Article and blogs
 1. https://stackshare.io/feed
+
+### Editors
+1. https://repl.it/
+2. https://builderx.io/
