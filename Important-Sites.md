@@ -37,4 +37,5 @@
 
 ### Deployment
 1. https://www.heroku.com/
+2. https://www.netlify.com/
 
