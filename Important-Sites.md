@@ -39,3 +39,6 @@
 1. https://www.heroku.com/
 2. https://www.netlify.com/
 
+### CDN
+1. https://cdnjs.com/
+
