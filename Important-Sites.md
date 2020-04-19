@@ -15,6 +15,7 @@
 1. https://undraw.co/
 2. https://icons8.com/
 3. https://favicon.io/
+4. https://www.fotor.com/
 
 ### UI Design
 1. https://materializecss.com/
