@@ -25,6 +25,9 @@
 1. https://zerotomastery.io/
 2. https://courses.learncodeonline.in/learn
 
+### Community
+1. https://discordapp.com/
+
 ### Resume Making
 1. https://novoresume.com/
 2. http://changeleaders.cvowl.com/?utm_source=changeleaders&utm_medium=email
