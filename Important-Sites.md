@@ -16,6 +16,7 @@
 2. https://icons8.com/
 3. https://favicon.io/
 4. https://www.fotor.com/
+5. https://tomitm.github.io/appmanifest/
 
 ### UI Design
 1. https://materializecss.com/
