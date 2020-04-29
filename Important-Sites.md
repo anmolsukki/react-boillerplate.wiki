@@ -18,10 +18,14 @@
 4. https://www.fotor.com/
 5. https://tomitm.github.io/appmanifest/
 6. https://app-manifest.firebaseapp.com/
+7. https://loading.io/
 
 ### UI Design
 1. https://materializecss.com/
 2. https://www.creative-tim.com/
+3. https://www.react-spring.io/
+4. https://www.framer.com/motion/
+5. https://lottiefiles.com/
 
 ### Learning Site
 1. https://zerotomastery.io/
