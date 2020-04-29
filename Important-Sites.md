@@ -19,6 +19,7 @@
 5. https://tomitm.github.io/appmanifest/
 6. https://app-manifest.firebaseapp.com/
 7. https://loading.io/
+8. https://bennettfeely.com/clippy/
 
 ### UI Design
 1. https://materializecss.com/
