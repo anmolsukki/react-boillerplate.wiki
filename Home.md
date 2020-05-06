@@ -56,3 +56,15 @@
 4. Mobile/Responsive Web Design Tester
 5. Hunter: Find email addresses in seconds
 6. Color Picker
+
+### VS Code Extension
+1. GitLens
+2. Live Server
+3. Prettier
+4. ES7 React/Redux/GraphQL/React-Native snippets
+5. ESLint
+6. JavaScript (ES6) code snippets
+7. Material Icon Theme
+8. vscode-styled-components
+9. Bracket Pair Colorizer 2
+10. Vscode jsx style
