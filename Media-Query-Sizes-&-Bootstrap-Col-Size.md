@@ -9,3 +9,7 @@
 
 @media only screen and (min-width: 992px) and (max-width: 1199px){ ... }
 ```
+
+```
+<div className="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12">
+```
