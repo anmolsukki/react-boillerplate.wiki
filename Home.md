@@ -16,11 +16,13 @@
 
 ### Icons Design
 1. https://undraw.co/illustrations
-2. https://icons8.com/
-3. https://favicon.io/
-4. https://www.fotor.com/
-5. https://lottiefiles.com/
-6. https://bennettfeely.com/clippy/
+2. https://paletton.com/
+3. https://picsum.photos/
+4. https://icons8.com/
+5. https://favicon.io/
+6. https://www.fotor.com/
+7. https://lottiefiles.com/
+8. https://bennettfeely.com/clippy/
 
 ### UI Design
 1. https://materializecss.com/
