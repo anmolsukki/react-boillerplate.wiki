@@ -10,19 +10,27 @@
 2. https://tomitm.github.io/appmanifest/
 
 ### Color Picker
-1. https://flatuicolors.com/
-2. https://www.color-hex.com/
+1. https://paletton.com/
+2. https://flatuicolors.com/
+3. https://www.color-hex.com/
 4. https://www.w3schools.com/colors/default.asp
 
 ### Icons Design
 1. https://undraw.co/illustrations
-2. https://paletton.com/
-3. https://picsum.photos/
-4. https://icons8.com/
-5. https://favicon.io/
-6. https://www.fotor.com/
-7. https://lottiefiles.com/
-8. https://bennettfeely.com/clippy/
+2. https://icons8.com/ouch
+3. https://lottiefiles.com/
+4. https://delesign.com/free-designs/graphics
+5. https://illlustrations.co/
+6. https://icons8.com/
+7. https://www.colorsandfonts.com/index.html
+8. https://favicon.io/
+9. https://www.fotor.com/
+10. https://bennettfeely.com/clippy/
+11. https://picsum.photos/
+12. https://unsplash.com/
+13. https://www.startupmilk.com/
+14. https://mixkit.co/
+15. https://www.kapwing.com/
 
 ### UI Design
 1. https://materializecss.com/
@@ -36,6 +44,7 @@
 
 ### Article and blogs
 1. https://stackshare.io/feed
+2. https://zerotomastery.io/
 
 ### Community
 1. https://discordapp.com/
