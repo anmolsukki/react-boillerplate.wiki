@@ -59,6 +59,7 @@
 1. https://www.heroku.com/
 2. https://www.netlify.com/
 3. http://zeit.co/
+4. https://go.fast.io/sites
 
 ### Chrome Extension
 1. React Developer Tools
