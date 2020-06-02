@@ -67,7 +67,7 @@
 3. WhatRuns
 4. Mobile/Responsive Web Design Tester
 5. Hunter: Find email addresses in seconds
-6. Color Picker
+6. Rainbow Color Picker
 
 ### VS Code Extension
 1. GitLens
