@@ -64,9 +64,9 @@
 ### Chrome Extension
 1. React Developer Tools
 2. Redux DevTools
-3. WhatRuns
+3. ColorZilla
 4. Mobile/Responsive Web Design Tester
-5. Rainbow Color Picker
+5. JSON Formatter
 
 ### VS Code Extension
 1. GitLens
