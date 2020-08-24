@@ -79,3 +79,4 @@
 8. vscode-styled-components
 9. Bracket Pair Colorizer 2
 10. Vscode jsx style
+11. Git History
